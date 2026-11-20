@@ -21,3 +21,7 @@ Oh yea
 
 if you wanna interac but you are in a problematic fandom but you are NOT, still interact. otherwise please dont. etc; tcoaal forsaken changed(game)
 just bc i didnt include a fandom here does not mean it applies
+
+
+extra extra note: if i have dniuid you may whisp me for cuddles, im not always THAT unhappy
+seeing the asks on my atabook makes me feel bad cus i couldnt cuddle those people. sobsob
